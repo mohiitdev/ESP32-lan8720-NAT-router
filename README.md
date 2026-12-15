@@ -10,7 +10,7 @@ Modem / Router (LAN port)
       LAN8720 (RMII PHY)
           │
           ▼
-        ESP32  ── NAT (NAPT) ──►  Wi-Fi Access Point  ──►  Your phones / laptops
+        ESP32  ── NAT (NAPT) ──►  Wi-Fi Access Point  ──►  user
 ```
 
 Built with **ESP-IDF** (via **PlatformIO**). No Arduino layer, no extra libraries.
