@@ -71,7 +71,7 @@ Adjust these three values to match your module. If your LAN8720 is powered direc
 
 ---
 
-## ⚠️ Important: GPIO0 and Uploading
+##  Important: GPIO0 and Uploading
 
 The LAN8720 module's 50 MHz clock is wired to **GPIO0**. GPIO0 is also the ESP32's **boot-mode strapping pin**, so the clock signal interferes with flashing.
 
@@ -179,7 +179,6 @@ All user settings are `#define`s at the top of `main.c`.
 | `PIN_PHY_POWER` | `16` | GPIO that switches PHY/oscillator power |
 | `PHY_POWER_ON_LEVEL` | `0` | GPIO level that turns the PHY on |
 
-> 🔒 **Change the default Wi-Fi password** before using this on a real network.
 
 ---
 
