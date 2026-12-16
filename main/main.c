@@ -1,7 +1,7 @@
 /*
  * ESP32 + LAN8720  =>  NAT Router
  *
- *   Modem/router (LAN cable) --> LAN8720 --> ESP32 --(NAT)--> Wi-Fi AP --> phones / laptops
+ *   Modem/router (LAN cable) --> LAN8720 --> ESP32 --(NAT)--> Wi-Fi AP --> user
  *
  * ESP-IDF 5.3 or newer
  */
